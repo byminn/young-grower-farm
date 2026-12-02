@@ -234,3 +234,5 @@ header { border-color: #eceeea; }
 @media (max-width: 1000px) {
   .facility-card-photo { margin: -24px -24px 25px; }
 }
+
+.clean-facility { background-color: #fff; }
