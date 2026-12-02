@@ -252,3 +252,7 @@ header { border-color: #eceeea; }
 .clean-evidence-list h3 { font-size: clamp(20px, 1.8vw, 25px); font-weight: 500; line-height: 1.5; }
 .clean-evidence-list p { max-width: 100%; margin-top: 14px; font-size: 15px; line-height: 1.85; }
 .clean-evidence-list .evidence-detail-link { display: inline-block; margin-top: 16px; font-size: 13px; }
+
+/* Disclose illustrative story photographs without changing their layout. */
+.story-photo--generated { position: relative; }
+.story-photo--generated figcaption { position: absolute; right: 10px; bottom: 10px; margin: 0; padding: 4px 8px; border-radius: 3px; background: rgba(255,255,255,.9); color: #566359; font-size: 11px; line-height: 1.5; }
