@@ -264,9 +264,11 @@ header { border-color: #eceeea; }
 .home-redesign .growth-card:nth-child(3) .growth-card-photo img { filter: saturate(.8); }
 
 /* Story greeting: plain background with the representative's actual portrait. */
-.ceo-note--portrait { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); align-items: center; gap: clamp(32px,5vw,72px); background: transparent; padding: 0; margin-top: 90px; }
+.ceo-note--portrait { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: center; gap: clamp(30px,5vw,76px); background: transparent; padding: 0; margin-top: 90px; }
 .ceo-note--portrait h2 { font-size: clamp(28px,3vw,44px); line-height: 1.45; }
 .ceo-note--portrait p { font-size: 17px; }
 .ceo-note-photo { margin: 0; }
-.ceo-note-photo img { display: block; width: 100%; height: auto; border-radius: 8px; }
-@media (max-width: 760px) { .ceo-note--portrait { grid-template-columns: 1fr; margin-top: 56px; gap: 30px; } .ceo-note-photo { width: 100%; max-width: 480px; } }
+.ceo-note-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; border-radius: inherit; }
+@media (max-width: 760px) { .ceo-note--portrait { grid-template-columns: 1fr; margin-top: 56px; gap: 30px; } .ceo-note-photo { width: 100%; max-width: none; } }
+
+@media (min-width: 761px) and (max-width: 1000px) { .ceo-note--portrait { gap: 28px; } }
