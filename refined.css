@@ -236,3 +236,10 @@ header { border-color: #eceeea; }
 }
 
 .clean-facility { background-color: #fff; }
+
+/* Alternate full-width backgrounds along the homepage story. */
+.home-band--white { background-color: #fff; }
+.home-band--ivory { background-color: var(--section-ivory); }
+.home-band > section { background-color: transparent; }
+.home-band .clean-evidence { padding-top: clamp(70px, 8.5vw, 130px); }
+.home-band #business { padding-top: clamp(85px, 10vw, 155px); }
