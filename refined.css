@@ -282,3 +282,6 @@ header { border-color: #eceeea; }
 .value-criteria-band { background: #fcfbf8; border-top: 1px solid #eeece6; padding-block: 90px; }
 .value-criteria-band > .brand-story-row { padding-block: 0; border: 0; }
 @media (max-width: 760px) { .philosophy-values-layout { padding-bottom: 48px; } .value-criteria-band { padding-block: 56px; } }
+
+.business-flow-page .story-copy h3 { font-size: clamp(24px, 2.3vw, 34px); line-height: 1.4; margin-bottom: 20px; }
+.business-flow-page .story-copy p { font-size: 17px; line-height: 1.9; }
