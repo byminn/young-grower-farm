@@ -272,3 +272,7 @@ header { border-color: #eceeea; }
 @media (max-width: 760px) { .ceo-note--portrait { grid-template-columns: 1fr; margin-top: 56px; gap: 30px; } .ceo-note-photo { width: 100%; max-width: none; } }
 
 @media (min-width: 761px) and (max-width: 1000px) { .ceo-note--portrait { gap: 28px; } }
+
+/* Illustrative photographs for the three company values. */
+.research-grid--values .value-photo { margin: 0 0 26px; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 3px; }
+.research-grid--values .value-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
