@@ -223,3 +223,7 @@ header { border-color: #eceeea; }
 .growth-card p { font-size: 14px; line-height: 1.8; }
 @media (max-width: 1000px) { .growth-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 24px; } }
 @media (max-width: 560px) { .growth-card-grid { grid-template-columns: 1fr; gap: 36px; } .growth-card .growth-card-photo { aspect-ratio: 4 / 3; } }
+
+/* Near-white ivory gently separates editorial sections. */
+:root { --section-ivory: #fcfbf8; }
+.clean-story, .section-ivory, .soft { background-color: var(--section-ivory); }
