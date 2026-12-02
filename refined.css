@@ -243,3 +243,7 @@ header { border-color: #eceeea; }
 .home-band > section { background-color: transparent; }
 .home-band .clean-evidence { padding-top: clamp(70px, 8.5vw, 130px); }
 .home-band #business { padding-top: clamp(85px, 10vw, 155px); }
+
+.clean-research > .research-lab-photo { display: flex; flex-direction: column; gap: 8px; overflow: visible; }
+.clean-research > .research-lab-photo img { height: calc(100% - 24px); border-radius: 8px; }
+.research-lab-photo figcaption { color: var(--muted); font-size: 11px; line-height: 16px; text-align: right; }
