@@ -276,3 +276,9 @@ header { border-color: #eceeea; }
 /* Illustrative photographs for the three company values. */
 .research-grid--values .value-photo { margin: 0 0 26px; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 3px; }
 .research-grid--values .value-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Separate the practical criteria from the three company values. */
+.philosophy-values-layout { padding-bottom: 80px; }
+.value-criteria-band { background: #fcfbf8; border-top: 1px solid #eeece6; padding-block: 90px; }
+.value-criteria-band > .brand-story-row { padding-block: 0; border: 0; }
+@media (max-width: 760px) { .philosophy-values-layout { padding-bottom: 48px; } .value-criteria-band { padding-block: 56px; } }
