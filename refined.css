@@ -247,3 +247,8 @@ header { border-color: #eceeea; }
 .clean-research > .research-lab-photo { display: flex; flex-direction: column; gap: 8px; overflow: visible; }
 .clean-research > .research-lab-photo img { height: calc(100% - 24px); border-radius: 8px; }
 .research-lab-photo figcaption { color: var(--muted); font-size: 11px; line-height: 16px; text-align: right; }
+
+.clean-evidence-list > a { display: block; padding-block: 28px; }
+.clean-evidence-list h3 { font-size: clamp(20px, 1.8vw, 25px); font-weight: 500; line-height: 1.5; }
+.clean-evidence-list p { max-width: 100%; margin-top: 14px; font-size: 15px; line-height: 1.85; }
+.clean-evidence-list .evidence-detail-link { display: inline-block; margin-top: 16px; font-size: 13px; }
