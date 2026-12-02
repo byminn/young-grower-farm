@@ -227,3 +227,10 @@ header { border-color: #eceeea; }
 /* Near-white ivory gently separates editorial sections. */
 :root { --section-ivory: #fcfbf8; }
 .clean-story, .section-ivory, .soft { background-color: var(--section-ivory); }
+
+.clean-facility-grid > a { overflow: hidden; }
+.facility-card-photo { margin: -32px -32px 25px; aspect-ratio: 16 / 10; overflow: hidden; }
+.facility-card-photo img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1000px) {
+  .facility-card-photo { margin: -24px -24px 25px; }
+}
