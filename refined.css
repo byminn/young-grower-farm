@@ -260,3 +260,5 @@ header { border-color: #eceeea; }
 /* A consistent, softly lit documentary tone for the four growth photographs. */
 .home-redesign .growth-card-photo img { filter: saturate(.84) contrast(.94) brightness(1.06); }
 .home-redesign .growth-card:first-child .growth-card-photo img { filter: saturate(.7) contrast(.9) brightness(1.09); }
+
+.home-redesign .growth-card:nth-child(3) .growth-card-photo img { filter: saturate(.8); }
