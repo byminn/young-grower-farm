@@ -573,3 +573,10 @@ header { border-color: #eceeea; }
 .product-catalog-page .portfolio-chapter:first-child { padding-top:0; }
 @media (max-width:1000px) { .product-catalog-page .portfolio-items { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (max-width:600px) { .product-catalog-page .portfolio-items { grid-template-columns:1fr; } .product-catalog-page .portfolio-items .contain { height:290px; } }
+
+/* Topic-specific hero photographs with a consistent reading surface. */
+.detail-hero.refreshed-trust-hero { isolation:isolate; overflow:hidden; background:#263d32; }
+.detail-hero.refreshed-trust-hero .detail-hero-image { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 48%; z-index:-2; }
+.detail-hero.refreshed-trust-hero::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,rgba(15,33,25,.65),rgba(15,33,25,.48),rgba(15,33,25,.65)); }
+.detail-hero.refreshed-trust-hero > .wrap { position:relative; }
+.clean-hero.refreshed-trust-hero > img { object-position:center 48%; }
