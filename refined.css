@@ -517,3 +517,9 @@ header { border-color: #eceeea; }
 
 .bio-research-page #compounds .section-intro,
 .bio-research-page #compounds .section-intro p { max-width:none; }
+
+.infrastructure-page .facility-grid > section { padding:0 0 24px; overflow:hidden; }
+.infrastructure-page .facility-grid > section > :not(.infra-card-photo) { margin-left:22px; margin-right:22px; }
+.infra-card-photo { position:relative; aspect-ratio:4/3; margin:0 0 24px; background:#f2f1ed; overflow:hidden; }
+.infra-card-photo img { width:100%; height:100%; object-fit:cover; display:block; }
+.infra-card-photo figcaption { position:absolute; bottom:7px; right:7px; padding:3px 6px; font-size:10px; color:#566359; background:rgba(255,255,255,.92); border-radius:2px; }
