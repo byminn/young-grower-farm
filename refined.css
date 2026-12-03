@@ -331,3 +331,12 @@ header { border-color: #eceeea; }
 .company-overview-page .detail-article > .section-intro p { max-width: none; }
 .company-business-photo { margin: 0 0 24px; aspect-ratio: 4 / 3; border-radius: 3px; overflow: hidden; }
 .company-business-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Values are supported by review criteria and relevant company information. */
+.research-grid--values .value-review-point { border-top: 1px solid var(--line); padding-top: 16px; margin-top: 22px; font-size: 14px; }
+.value-review-point > span { display: block; color: var(--green); font-size: 12px; font-weight: 600; margin-bottom: 5px; }
+.research-grid--values .text-link { margin-top: 18px; }
+.value-review-steps { margin: 26px 0; }
+.value-review-steps > div { padding: 15px 0; border-top: 1px solid var(--line); }
+.value-review-steps dt { color: var(--green); font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+.value-review-steps dd { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
