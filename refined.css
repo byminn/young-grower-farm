@@ -306,3 +306,6 @@ header { border-color: #eceeea; }
  .timeline--centered .phase-period { font-size: 29px; margin-bottom: 12px; }
  .timeline--centered .history-phase li { font-size: 15px; }
 }
+
+.history-intro-centered { max-width: none; text-align: center; }
+.history-intro-centered p { margin-inline: auto; }
