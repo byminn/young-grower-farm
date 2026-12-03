@@ -491,3 +491,8 @@ header { border-color: #eceeea; }
 .bio-step-photo img { display:block; width:100%; height:100%; object-fit:cover; }
 .bio-step-photo figcaption { position:absolute; right:7px; bottom:7px; padding:3px 6px; font-size:9px; color:#59625b; background:rgba(255,255,255,.92); border-radius:2px; }
 @media (max-width:560px) { .bio-research-page .process-strip { grid-template-columns:1fr; gap:32px; } .bio-step-photo { aspect-ratio:16/10; margin-bottom:18px; } }
+
+.bio-products-story { padding:0; border:0; }
+.bio-products-story .story-photo { height:clamp(340px,36vw,500px); }
+.bio-products-story h2 { font-size:clamp(28px,3vw,44px); line-height:1.45; }
+@media (max-width:760px) { .bio-products-story .story-photo { height:320px; } }
