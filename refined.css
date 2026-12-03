@@ -340,3 +340,31 @@ header { border-color: #eceeea; }
 .value-review-steps > div { padding: 15px 0; border-top: 1px solid var(--line); }
 .value-review-steps dt { color: var(--green); font-size: 16px; font-weight: 600; margin-bottom: 6px; }
 .value-review-steps dd { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.8; }
+
+/* Production information uses actual crop and facility photographs. */
+.production-profile-page .production-crop-grid { gap: 36px; }
+.production-profile-page .production-crop-grid > figure { display: block; }
+.production-profile-page .production-crop-grid .contain { height: auto; padding: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 3px; }
+.production-profile-page .production-crop-grid img { display: block; object-fit: cover; }
+.production-crop-grid figcaption { padding-top: 24px; }
+.production-profile-page .production-crop-grid h3 { font-size: 25px; }
+.production-profile-page .production-crop-grid p { font-size: 16px; line-height: 1.9; }
+.production-mushroom-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(28px,5vw,70px); align-items: center; }
+.production-facility-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; }
+.production-facility-photo figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
+.production-species-list > section { padding: 22px 0; border-top: 1px solid var(--line); }
+.production-species-list h3 { font-size: 23px; }
+.production-species-list p { color: var(--muted); margin-top: 12px; line-height: 1.8; }
+.production-sourcing-table { width: 100%; border-collapse: collapse; margin: 28px 0; font-size: 16px; line-height: 1.8; }
+.production-sourcing-table th, .production-sourcing-table td { padding: 20px 18px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+.production-sourcing-table thead th { border-top: 1px solid var(--line); color: var(--green); background: #fcfbf8; }
+.production-sourcing-table tbody th { font-weight: 500; width: 20%; }
+.production-sourcing-table tbody td:nth-child(2) { width: 38%; }
+.production-profile-page #mushrooms > .wrap > .text-link { margin-top: 28px; }
+.production-sourcing-table caption { text-align: left; font-size: 14px; color: var(--muted); padding-bottom: 12px; }
+@media (max-width: 760px) {
+ .production-profile-page .production-crop-grid { grid-template-columns: 1fr; gap: 34px; }
+ .production-mushroom-layout { grid-template-columns: 1fr; gap: 26px; }
+ .production-sourcing-table { font-size: 14px; }
+ .production-sourcing-table th, .production-sourcing-table td { padding: 15px 8px; overflow-wrap: anywhere; }
+}
