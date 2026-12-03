@@ -496,3 +496,5 @@ header { border-color: #eceeea; }
 .bio-products-story .story-photo { height:clamp(340px,36vw,500px); }
 .bio-products-story h2 { font-size:clamp(28px,3vw,44px); line-height:1.45; }
 @media (max-width:760px) { .bio-products-story .story-photo { height:320px; } }
+.bio-product-real-photo { position:relative; }
+.bio-product-real-photo figcaption { position:absolute; bottom:10px; right:10px; left:10px; width:fit-content; margin:0 0 0 auto; padding:4px 8px; border-radius:3px; background:rgba(255,255,255,.92); color:#566359; font-size:11px; line-height:1.5; }
