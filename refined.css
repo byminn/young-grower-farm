@@ -401,3 +401,30 @@ header { border-color: #eceeea; }
 .materials-linked-facility img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; }
 .materials-linked-facility figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
 @media (max-width: 760px) { .materials-capability-intro { grid-template-columns: 1fr; gap: 28px; } }
+
+/* Food materials: process detail and development review. */
+.materials-profile-page .materials-spec-list { margin:26px 0; border-top:1px solid var(--line); font-size:15px; line-height:1.8; }
+.materials-spec-list > div { display:grid; grid-template-columns:90px 1fr; gap:16px; padding:12px 0; border-bottom:1px solid var(--line); }
+.materials-spec-list dt { color:var(--green); font-weight:600; }
+.materials-spec-list dd { margin:0; color:var(--muted); }
+.materials-profile-page .materials-technical-table tbody th { width:22%; font-size:20px; color:var(--green); }
+.materials-technical-table small { display:block; margin-top:8px; font-size:12px; letter-spacing:.04em; font-weight:400; color:var(--muted); }
+.materials-technical-table td { width:39%; color:var(--muted); }
+.materials-technical-table td strong { display:inline-block; margin-bottom:6px; color:var(--ink); font-weight:500; }
+.materials-profile-page .materials-process-note { margin:-8px 0 32px; font-size:13px; color:var(--muted); line-height:1.8; }
+.materials-development-flow { display:grid; grid-template-columns:repeat(4,1fr); gap:28px; margin:0 0 42px; padding:0; list-style:none; }
+.materials-development-flow li { padding:24px 0; border-top:1px solid var(--line); }
+.materials-development-flow li > span { font-size:14px; color:var(--green); letter-spacing:.1em; }
+.materials-development-flow h3 { margin:18px 0 14px; font-size:23px; }
+.materials-development-flow p { font-size:15px; line-height:1.9; color:var(--muted); margin:0; }
+@media (max-width:800px) {
+ .materials-development-flow { grid-template-columns:repeat(2,1fr); gap:12px 24px; }
+ .materials-profile-page .materials-technical-table tbody th { font-size:16px; }
+}
+@media (max-width:560px) {
+ .materials-profile-page .materials-technical-table thead { display:none; }
+ .materials-profile-page .materials-technical-table tr { display:block; padding:18px 0; border-top:1px solid var(--line); }
+ .materials-profile-page .materials-technical-table tbody th, .materials-profile-page .materials-technical-table td { display:block; width:100%; border:0; padding:7px 0; }
+ .materials-development-flow { grid-template-columns:1fr; gap:0; }
+ .materials-development-flow h3 { margin:10px 0; }
+}
