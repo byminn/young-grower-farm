@@ -368,3 +368,9 @@ header { border-color: #eceeea; }
  .production-sourcing-table { font-size: 14px; }
  .production-sourcing-table th, .production-sourcing-table td { padding: 15px 8px; overflow-wrap: anywhere; }
 }
+
+.production-profile-page .production-species-grid > section { padding: 0 0 24px; border: 0; background: transparent; }
+.production-species-photo { margin: 0 0 24px; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 3px; }
+.production-species-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.production-species-grid h3 { font-size: 25px; }
+.production-species-grid p { font-size: 16px; line-height: 1.85; }
