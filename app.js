@@ -110,8 +110,8 @@ function initializeScrollEffects() {
     ['.brand-story-row:not(.cultivation-article .brand-story-row, .illustrated-story), .brand-line', 'up'],
     ['.cultivation-article .brand-story-row:not(.reverse)', 'left'],
     ['.cultivation-article .brand-story-row.reverse', 'right'],
-    ['.history-phase:nth-child(odd) > .phase-period, .history-phase:nth-child(odd) > h3', 'right'],
-    ['.history-phase:nth-child(even) > .phase-period, .history-phase:nth-child(even) > h3', 'left'],
+    ['.timeline--centered .history-phase:nth-child(odd) > .history-content', 'left'],
+    ['.timeline--centered .history-phase:nth-child(even) > .history-content', 'right'],
     ['.field-copy', 'left'],
     ['.field-picture', 'right'],
     ['.ceo-row:not(.ceo-row-reverse) > figure, .ceo-row-reverse > .ceo-copy', 'left'],
@@ -180,7 +180,7 @@ function initializeScrollEffects() {
 
 
 function initializeHistoryLineAnimations() {
-  const lines = document.querySelectorAll('.history-phase li');
+  const lines = document.querySelectorAll('.timeline:not(.timeline--centered) .history-phase li');
   if (!lines.length || reducedMotion.matches || !('IntersectionObserver' in window)) return;
 
   const lineObserver = new IntersectionObserver((entries) => {

@@ -285,3 +285,24 @@ header { border-color: #eceeea; }
 
 .business-flow-page .story-copy h3 { font-size: clamp(24px, 2.3vw, 34px); line-height: 1.4; margin-bottom: 20px; }
 .business-flow-page .story-copy p { font-size: 17px; line-height: 1.9; }
+
+/* Company history follows a central axis with alternating milestones. */
+.timeline--centered { position: relative; max-width: 1100px; margin-top: 64px; padding-top: 8px; }
+.timeline--centered::before { content: ""; position: absolute; top: 22px; bottom: 48px; left: 50%; width: 1px; background: #d8dfd9; transform: translateX(-50%); }
+.timeline--centered .history-phase { position: relative; display: grid; grid-template-columns: minmax(0,1fr) 64px minmax(0,1fr); gap: 0; border: 0; padding: 0 0 60px; }
+.timeline--centered .history-phase::before { content: ""; position: absolute; top: 16px; left: 50%; width: 11px; height: 11px; border-radius: 50%; background: var(--green); border: 5px solid #fff; box-shadow: 0 0 0 1px #d8dfd9; transform: translateX(-50%); z-index: 1; }
+.timeline--centered .history-content { min-width: 0; }
+.timeline--centered .history-phase:nth-child(odd) .history-content { grid-column: 1; text-align: right; }
+.timeline--centered .history-phase:nth-child(even) .history-content { grid-column: 3; text-align: left; }
+.timeline--centered .phase-period { margin-bottom: 16px; font-size: 36px; font-weight: 600; }
+.timeline--centered .history-phase h2 { margin-bottom: 12px; font-size: clamp(21px,2vw,26px); line-height: 1.45; }
+.timeline--centered .history-phase li { font-size: 16px; line-height: 1.85; }
+@media (max-width: 760px) {
+ .timeline--centered { margin-top: 40px; }
+ .timeline--centered::before { left: 10px; }
+ .timeline--centered .history-phase { grid-template-columns: 40px minmax(0,1fr); padding-bottom: 42px; }
+ .timeline--centered .history-phase::before { left: 10px; top: 12px; }
+ .timeline--centered .history-phase:nth-child(n) .history-content { grid-column: 2; text-align: left; }
+ .timeline--centered .phase-period { font-size: 29px; margin-bottom: 12px; }
+ .timeline--centered .history-phase li { font-size: 15px; }
+}
