@@ -452,3 +452,9 @@ header { border-color: #eceeea; }
 
 /* Use a single heading scale throughout the company overview content. */
 .company-overview-page .detail-article h2 { font-size:clamp(28px,3vw,44px); line-height:1.45; }
+
+.company-values-page .company-research-document { position:relative; background:#f8f8f5; padding:20px; }
+.values-evidence-section { padding:30px 0 60px; background:#fff; }
+.values-evidence-row { border-bottom:0; }
+.values-evidence-row h2 { font-size:clamp(28px,3vw,44px); line-height:1.45; }
+@media (max-width:760px) { .values-evidence-section { padding:0 0 32px; } }
