@@ -536,3 +536,8 @@ header { border-color: #eceeea; }
 .quality-evidence-page .company-certificate a { display:block; }
 .quality-evidence-page .company-certificate a:focus-visible { outline:2px solid var(--green); outline-offset:4px; }
 @media (max-width:560px) { .quality-document-facts > div { grid-template-columns:76px minmax(0,1fr); gap:12px; } }
+
+.quality-evidence-page #analysis .company-certificate { padding:16px; }
+.quality-evidence-page #analysis .company-certificate a { width:100%; }
+.quality-evidence-page #analysis .company-certificate img { display:block; width:100%; max-width:none; height:auto; max-height:none; }
+.quality-evidence-page #analysis .company-certificate figcaption { margin-top:14px; text-align:center; }
