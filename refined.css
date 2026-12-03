@@ -541,3 +541,6 @@ header { border-color: #eceeea; }
 .quality-evidence-page #analysis .company-certificate a { width:100%; }
 .quality-evidence-page #analysis .company-certificate img { display:block; width:100%; max-width:none; height:auto; max-height:none; }
 .quality-evidence-page #analysis .company-certificate figcaption { margin-top:14px; text-align:center; }
+
+.quality-evidence-page .detail-article > .section-intro,
+.quality-evidence-page .detail-article > .section-intro p { max-width:none; }
