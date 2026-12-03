@@ -479,3 +479,9 @@ header { border-color: #eceeea; }
 .materials-profile-page .materials-method-section .story-copy h3 { font-size:21px; margin:0 0 18px; }
 .materials-method-section .materials-method-note { font-size:14px; line-height:1.8; color:var(--muted); }
 @media (max-width:760px) { .materials-method-section .story-photo { height:300px; } }
+
+.materials-method-section .materials-actual-photo { background:#fff; border:1px solid var(--line); padding:22px; }
+.materials-method-section .materials-actual-photo img { object-fit:contain; }
+.materials-method-section .materials-actual-photo figcaption { position:absolute; bottom:8px; right:10px; padding:3px 7px; background:rgba(255,255,255,.94); font-size:11px; color:var(--muted); }
+.materials-product-applications { border-top:1px solid var(--line); }
+.materials-profile-page #development { background:#fcfbf8; }
