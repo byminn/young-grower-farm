@@ -565,3 +565,11 @@ header { border-color: #eceeea; }
 .catalog-group-title { font-size:23px; line-height:1.5; color:var(--green); margin:0; }
 .product-catalog-page .catalog-product-group .portfolio-items { margin-top:22px; }
 .product-catalog-page .catalog-product-card h4 { font-size:21px; line-height:1.55; margin:0; color:var(--ink); font-weight:600; }
+
+.product-catalog-page .portfolio-items { grid-template-columns:repeat(4,minmax(0,1fr)); gap:22px; }
+.product-catalog-page .portfolio-items .contain { height:250px; padding:20px; }
+.product-catalog-page .portfolio-items figcaption { padding:22px 18px; }
+.product-catalog-page .catalog-product-card h4 { font-size:19px; }
+.product-catalog-page .portfolio-chapter:first-child { padding-top:0; }
+@media (max-width:1000px) { .product-catalog-page .portfolio-items { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:600px) { .product-catalog-page .portfolio-items { grid-template-columns:1fr; } .product-catalog-page .portfolio-items .contain { height:290px; } }
