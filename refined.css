@@ -485,3 +485,9 @@ header { border-color: #eceeea; }
 .materials-method-section .materials-actual-photo figcaption { position:absolute; bottom:8px; right:10px; padding:3px 7px; background:rgba(255,255,255,.94); font-size:11px; color:var(--muted); }
 .materials-product-applications { border-top:1px solid var(--line); }
 .materials-profile-page #development { background:#fcfbf8; }
+
+.bio-research-page .process-strip { border-top:0; padding-top:0; gap:28px; }
+.bio-step-photo { position:relative; aspect-ratio:4/3; margin:0 0 24px; overflow:hidden; border-radius:3px; background:#f6f5f1; }
+.bio-step-photo img { display:block; width:100%; height:100%; object-fit:cover; }
+.bio-step-photo figcaption { position:absolute; right:7px; bottom:7px; padding:3px 6px; font-size:9px; color:#59625b; background:rgba(255,255,255,.92); border-radius:2px; }
+@media (max-width:560px) { .bio-research-page .process-strip { grid-template-columns:1fr; gap:32px; } .bio-step-photo { aspect-ratio:16/10; margin-bottom:18px; } }
