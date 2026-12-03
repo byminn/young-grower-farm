@@ -514,3 +514,6 @@ header { border-color: #eceeea; }
 .infra-processing-panel .research-grid > section { padding:22px 0; background:transparent; border-top:1px solid var(--line); }
 .infra-processing-panel h3 { font-size:23px; }
 @media (max-width:760px) { .infra-processing-panel { padding:24px; } .infrastructure-page .story-photo { height:320px; } }
+
+.bio-research-page #compounds .section-intro,
+.bio-research-page #compounds .section-intro p { max-width:none; }
