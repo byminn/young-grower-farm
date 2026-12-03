@@ -527,3 +527,12 @@ header { border-color: #eceeea; }
 .infra-card-heading { display:flex; align-items:baseline; flex-wrap:wrap; gap:6px 10px; margin-top:14px; margin-bottom:18px; }
 .infrastructure-page .infra-card-heading h3 { margin:0; font-size:21px; line-height:1.5; }
 .infra-card-meta { color:var(--muted); font-size:13px; font-weight:400; white-space:nowrap; }
+
+.quality-evidence-page .detail-article h2 { font-size:clamp(28px,3vw,44px); line-height:1.45; }
+.quality-document-facts { margin:26px 0; font-size:15px; line-height:1.85; }
+.quality-document-facts > div { display:grid; grid-template-columns:90px minmax(0,1fr); gap:18px; padding:13px 0; border-top:1px solid var(--line); }
+.quality-document-facts dt { color:var(--green); font-weight:500; }
+.quality-document-facts dd { margin:0; color:var(--muted); }
+.quality-evidence-page .company-certificate a { display:block; }
+.quality-evidence-page .company-certificate a:focus-visible { outline:2px solid var(--green); outline-offset:4px; }
+@media (max-width:560px) { .quality-document-facts > div { grid-template-columns:76px minmax(0,1fr); gap:12px; } }
