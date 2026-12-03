@@ -449,3 +449,6 @@ header { border-color: #eceeea; }
 .bio-evidence-panel img { display:block; width:100%; height:340px; object-fit:contain; background:#fafaf8; border:1px solid var(--line); }
 .bio-evidence-panel figcaption { font-size:12px; color:var(--muted); line-height:1.7; margin-top:10px; }
 @media (max-width:760px) { .bio-evidence-panel { grid-template-columns:1fr; padding:24px; } .bio-evidence-panel h3 { font-size:24px; } }
+
+/* Use a single heading scale throughout the company overview content. */
+.company-overview-page .detail-article h2 { font-size:clamp(28px,3vw,44px); line-height:1.45; }
