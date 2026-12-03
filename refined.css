@@ -374,3 +374,9 @@ header { border-color: #eceeea; }
 .production-species-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .production-species-grid h3 { font-size: 25px; }
 .production-species-grid p { font-size: 16px; line-height: 1.85; }
+
+.production-infra-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(30px,5vw,76px); align-items: center; }
+.production-infra-copy .section-intro { margin-bottom: 28px; }
+.production-infra-photo { aspect-ratio: 4 / 3; border-radius: 3px; overflow: hidden; }
+.production-infra-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 760px) { .production-infra-layout { grid-template-columns: 1fr; gap: 30px; } }
