@@ -433,3 +433,6 @@ header { border-color: #eceeea; }
 .materials-step-photo img { display:block; width:100%; height:100%; object-fit:cover; }
 .materials-step-photo figcaption { position:absolute; right:8px; bottom:8px; margin:0; padding:3px 7px; background:rgba(255,255,255,.9); border-radius:2px; color:#59625b; font-size:10px; line-height:1.6; }
 @media (max-width:560px) { .materials-development-flow .materials-step-photo { margin-bottom:20px; } }
+
+/* Keep image-and-copy headings consistent with the materials cards. */
+.materials-profile-page .story-copy h3 { font-size:24px; line-height:1.45; }
