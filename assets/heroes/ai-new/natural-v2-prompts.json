@@ -1,0 +1,25 @@
+{
+  "method": "built-in image_gen",
+  "images": [
+    {
+      "page": "philosophy.html",
+      "asset": "assets/heroes/ai-new/philosophy-natural-v2.jpg",
+      "prompt": "High resolution photorealistic wide 16:9 website hero photograph. A quiet candid breakfast setting in an ordinary bright home, a small bowl of plain brown rice, a glass of water and a few blueberries in a small dish, naturally placed not arranged in symmetry, ivory linen lightly creased, gentle side daylight. A healthy everyday food theme, no mushroom topping on rice. Trustworthy restrained editorial photography with natural colours, realistic materials and no artificial gloss, no people or faces. Leave broad calm negative space across the middle for centered Korean title overlay. Unique scene appropriate to this subject. No logos, writing, labels, captions or badges. Generic illustrative photograph, not a specific company's actual facility or products."
+    },
+    {
+      "page": "processing.html",
+      "asset": "assets/heroes/ai-new/processing-natural-v2.jpg",
+      "prompt": "High resolution photorealistic wide 16:9 website hero photograph. Interior of a modest practical food processing workshop, stainless worktables and a compact stainless tray-drying cabinet, ordinary light walls and clean grey floor, understated documentary view with believable slight everyday wear, no futuristic equipment, no staged raw ingredients on industrial surfaces. Trustworthy restrained editorial photography with natural colours, realistic materials and no artificial gloss, no people or faces. Leave broad calm negative space across the middle for centered Korean title overlay. Unique scene appropriate to this subject. No logos, writing, labels, captions or badges. Generic illustrative photograph, not a specific company's actual facility or products."
+    },
+    {
+      "page": "food-materials.html",
+      "asset": "assets/heroes/ai-new/food-materials-natural-v2.jpg",
+      "prompt": "High resolution photorealistic wide 16:9 website hero photograph. Candid food preparation workbench: a stainless tray with a modest amount of freeze-dried peach slices and blueberries, one small open glass jar of purple fruit powder and a stainless scoop resting naturally beside it. Soft overcast window light, real irregular pieces, no excessive display, no flowers or decorative leaves, ordinary clean food production room softly out of focus. Trustworthy restrained editorial photography with natural colours, realistic materials and no artificial gloss, no people or faces. Leave broad calm negative space across the middle for centered Korean title overlay. Unique scene appropriate to this subject. No logos, writing, labels, captions or badges. Generic illustrative photograph, not a specific company's actual facility or products."
+    },
+    {
+      "page": "products.html",
+      "asset": "assets/heroes/ai-new/products-natural-v2.jpg",
+      "prompt": "High resolution photorealistic wide 16:9 website hero photograph. Natural documentary-style overhead-oblique photograph of a simple tasting table: small shallow dishes with freeze-dried strawberry and peach pieces, a small bowl of brown rice, a few plain square rice crisps, one small jar of fruit powder. Loosely spaced with real texture and imperfect edges, muted neutral tabletop, soft window light, no stylized commercial arrangement, no packaging, no text. Trustworthy restrained editorial photography with natural colours, realistic materials and no artificial gloss, no people or faces. Leave broad calm negative space across the middle for centered Korean title overlay. Unique scene appropriate to this subject. No logos, writing, labels, captions or badges. Generic illustrative photograph, not a specific company's actual facility or products."
+    }
+  ]
+}
