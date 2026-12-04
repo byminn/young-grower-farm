@@ -626,3 +626,14 @@ header { border-color: #eceeea; }
 .company-contact-footer .company-footer-grid .footer-business-details { font-size:13px; }
 .company-contact-footer .company-footer-copyright { margin:0; padding:22px 0; border-top:1px solid #eceee8; text-align:center; color:#7c877f; font-size:11px; line-height:1.8; }
 @media (max-width:800px) { .company-footer-grid { grid-template-columns:1fr; padding:42px 0 24px; gap:26px; } .company-contact-footer .company-footer-grid h2 { margin-bottom:14px; font-size:22px; } .company-contact-footer .company-footer-grid p { font-size:15px; } }
+
+.site-footer.company-contact-footer { background:#faf9f5; }
+.company-footer-grid { padding:42px 0 26px; gap:36px; }
+.company-contact-footer .company-footer-grid h2 { font-size:22px; margin-bottom:20px; }
+.company-contact-footer .company-footer-grid p { font-size:15px; line-height:1.8; margin-bottom:10px; }
+.company-contact-footer .company-footer-copyright { padding:16px 0; }
+@media (max-width:800px) {
+ .company-footer-grid { padding:30px 0 18px; gap:20px; }
+ .company-contact-footer .company-footer-grid h2 { font-size:20px; margin-bottom:10px; }
+ .company-contact-footer .company-footer-grid p { font-size:14px; }
+}
