@@ -124,7 +124,14 @@ function initializeScrollEffects() {
     ['.channel', 'up'],
     ['.strip-inner > div', 'up'],
     ['.detail-article > .eyebrow, .detail-article > h2, .detail-article > .lead', 'up'],
-    ['.detail-article .editorial, .article-section, .detail-products .item', 'up'],
+    ['.detail-article .editorial, .detail-products .item', 'up'],
+    ['main .section-intro, .portfolio-heading, .catalog-group-title, .clean-section-heading', 'up'],
+    ['.research-grid > section, .facility-grid > section, .process-strip > section, .materials-development-flow > li, .catalog-product-card, .catalog-research-card, .company-profile-facts > div', 'up'],
+    ['.article-section > .facts > div, .contact-details > .facts > div, .product-note, .materials-reference-links', 'up'],
+    ['.intro-editorial > div, .clean-research > figure, .ceo-note-copy, .bio-evidence-panel > div', 'left'],
+    ['.intro-editorial > figure, .clean-research > div, .ceo-note-photo, .bio-evidence-panel > figure', 'right'],
+    ['.growth-card, .clean-product, .clean-facility-grid > a, .location-info', 'up'],
+    ['.location-card > iframe', 'left'],
   ];
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
@@ -133,10 +140,11 @@ function initializeScrollEffects() {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.08, rootMargin: '0px 0px -25px 0px' });
+  }, { threshold: 0.18, rootMargin: '0px 0px -60px 0px' });
 
   targets.forEach(([selector, direction]) => {
     document.querySelectorAll(selector).forEach((element, index) => {
+      if (element.classList.contains('reveal')) return;
       element.classList.add('reveal');
       element.dataset.direction = direction;
       element.style.setProperty('--reveal-delay', `${(index % 3) * 140}ms`);
@@ -269,18 +277,3 @@ document.querySelectorAll('.farm-journey').forEach(journey => {
   panels.forEach((panel, index) => { panel.hidden = index !== 0; });
   tablist.hidden = false;
 });
-
-if (document.body.classList.contains('home-redesign') && !reducedMotion.matches && 'IntersectionObserver' in window) {
-  const refinedObserver = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      refinedObserver.unobserve(entry.target);
-      entry.target.animate(
-        [{ opacity: .15, transform: 'translateY(22px)' }, { opacity: 1, transform: 'translateY(0)' }],
-        { duration: 650, easing: 'ease-out' },
-      );
-    }
-  }, { threshold: .16 });
-  document.querySelectorAll('.intro-editorial > div, .clean-section-heading, .clean-sector, .clean-product, .clean-research > div, .clean-evidence-list > a')
-    .forEach(element => refinedObserver.observe(element));
-}
