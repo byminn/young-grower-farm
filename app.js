@@ -101,6 +101,7 @@ function initializeScrollEffects() {
   if (reducedMotion.matches || !('IntersectionObserver' in window)) return;
 
   const targets = [
+    ['.clean-hero-copy > .eyebrow, .clean-hero-copy > h1, .clean-hero-copy > p', 'up'],
     ['.intro-picture', 'left'],
     ['.intro-copy', 'right'],
     ['.center-heading', 'down'],
@@ -130,7 +131,7 @@ function initializeScrollEffects() {
     ['.article-section > .facts > div, .contact-details > .facts > div, .product-note, .materials-reference-links', 'up'],
     ['.intro-editorial > div, .clean-research > figure, .ceo-note-copy, .bio-evidence-panel > div', 'left'],
     ['.intro-editorial > figure, .clean-research > div, .ceo-note-photo, .bio-evidence-panel > figure', 'right'],
-    ['.growth-card, .clean-product, .clean-facility-grid > a, .location-info', 'up'],
+    ['.growth-card, .clean-product, .clean-facility-grid > :is(a, div), .location-info', 'up'],
     ['.location-card > iframe', 'left'],
   ];
   const observer = new IntersectionObserver((entries) => {

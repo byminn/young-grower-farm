@@ -92,12 +92,12 @@ header { border-color: #eceeea; }
 .clean-facility-shade { background: rgb(20 41 28 / 8%); }
 .clean-facility .clean-label { color: white; }
 .clean-facility-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-.clean-facility-grid a { min-height: 260px; display: flex; flex-direction: column; padding: 32px; background: rgb(255 255 255 / 65%); color: var(--ink); border-radius: 8px; transition: transform .3s; }
-.clean-facility-grid a:nth-child(2) { background: rgb(255 255 255 / 65%); }
+.clean-facility-grid > :is(a, div) { min-height: 260px; display: flex; flex-direction: column; padding: 32px; background: rgb(255 255 255 / 65%); color: var(--ink); border-radius: 8px; transition: transform .3s; }
+.clean-facility-grid > :is(a, div):nth-child(2) { background: rgb(255 255 255 / 65%); }
 .clean-facility-grid h3 { font-size: 24px; font-weight: 500; }
 .clean-facility-grid p { font-size: 15px; margin-top: 18px; }
 .clean-facility-grid span { margin-top: auto; padding-top: 32px; font-size: 13px; }
-.clean-facility-grid a:hover { transform: translateY(-5px); }
+.clean-facility-grid > :is(a, div):hover { transform: translateY(-5px); }
 .clean-research { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 7%; }
 .clean-research > figure { height: 520px; overflow: hidden; border-radius: 8px; }
 .clean-research > figure img { width: 100%; height: 100%; object-fit: cover; }
@@ -123,7 +123,7 @@ header { border-color: #eceeea; }
 .clean-contact-action { display: block; margin-top: 35px; font-size: 14px; }
 
 @media (max-width: 1000px) {
-  .clean-facility-grid a { padding: 24px; }
+  .clean-facility-grid > :is(a, div) { padding: 24px; }
   .clean-research > figure { height: 420px; }
   .clean-evidence { grid-template-columns: 1fr 1.1fr; gap: 5%; }
 }
@@ -158,15 +158,15 @@ header { border-color: #eceeea; }
   .product-note { flex-direction: column; align-items: flex-start; gap: 10px; }
   .clean-facility { padding-block: 70px; }
   .clean-facility-grid { grid-template-columns: 1fr; }
-  .clean-facility-grid a { min-height: 220px; }
+  .clean-facility-grid > :is(a, div) { min-height: 220px; }
   .clean-research > figure { height: 360px; }
   .clean-evidence-list strong { font-size: 27px; }
   .clean-contact-grid { grid-template-columns: 1fr; }
   .clean-contact-grid > a { min-height: 340px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .clean-sector img, .clean-product img, .clean-facility-grid a { transition: none; }
-  .clean-sector:hover img, .clean-product:hover img, .clean-facility-grid a:hover { transform: none; }
+  .clean-sector img, .clean-product img, .clean-facility-grid > :is(a, div) { transition: none; }
+  .clean-sector:hover img, .clean-product:hover img, .clean-facility-grid > :is(a, div):hover { transform: none; }
 }
 
 /* Keep every homepage section title on its left content edge. */
@@ -207,7 +207,7 @@ header { border-color: #eceeea; }
 
 .clean-facility .clean-section-heading, .clean-facility .clean-label { color: #18211f; text-shadow: none; }
 
-.clean-facility-grid a { border: 1px solid #dce2dc; box-shadow: none; }
+.clean-facility-grid > :is(a, div) { border: 1px solid #dce2dc; box-shadow: none; }
 
 .clean-research-links div.clean-link { cursor: default; }
 .clean-research-links div.clean-link:hover { border-color: #bdc7ba; }
@@ -228,7 +228,7 @@ header { border-color: #eceeea; }
 :root { --section-ivory: #fcfbf8; }
 .clean-story, .section-ivory, .soft { background-color: var(--section-ivory); }
 
-.clean-facility-grid > a { overflow: hidden; }
+.clean-facility-grid > :is(a, div) { overflow: hidden; }
 .facility-card-photo { margin: -32px -32px 25px; aspect-ratio: 16 / 10; overflow: hidden; }
 .facility-card-photo img { width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 1000px) {
@@ -610,3 +610,9 @@ header { border-color: #eceeea; }
  .clean-hero.refreshed-trust-hero .hero-actions { margin-top:28px; gap:12px; }
  .hero-cta { min-width:128px; min-height:50px; font-size:16px; padding:12px 20px; }
 }
+
+.clean-hero-copy > .reveal:nth-child(1) { --reveal-delay:0ms !important; }
+.clean-hero-copy > .reveal:nth-child(2) { --reveal-delay:140ms !important; }
+.clean-hero-copy > .reveal:nth-child(3) { --reveal-delay:280ms !important; }
+.clean-hero .clean-sector, .clean-sector, .clean-product { cursor:default; }
+@media (max-width:760px) { .clean-hero.refreshed-trust-hero > img { object-position:65% center; } }
