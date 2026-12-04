@@ -278,3 +278,16 @@ document.querySelectorAll('.farm-journey').forEach(journey => {
   panels.forEach((panel, index) => { panel.hidden = index !== 0; });
   tablist.hidden = false;
 });
+
+// Load the third-party map only after the visitor chooses to connect.
+document.querySelectorAll('.optional-map').forEach((panel) => {
+  panel.querySelector('button').addEventListener('click', () => {
+    const frame = document.createElement('iframe');
+    frame.title = '영글어농장 Google 지도';
+    frame.src = panel.dataset.mapSrc;
+    frame.referrerPolicy = 'no-referrer';
+    frame.allowFullscreen = true;
+    panel.replaceChildren(frame);
+    panel.classList.add('is-loaded');
+  }, { once: true });
+});
